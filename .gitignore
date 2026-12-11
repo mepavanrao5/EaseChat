@@ -1,0 +1,21 @@
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+**/target/
+**/*.class
+
+# Node / React
+**/node_modules/
+**/dist/
+
+# IntelliJ
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
