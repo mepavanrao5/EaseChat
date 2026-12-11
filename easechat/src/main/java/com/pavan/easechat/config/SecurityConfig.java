@@ -51,7 +51,10 @@ public class SecurityConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-                List.of("http://localhost:5173", frontendUrl)
+                List.of(
+                        "http://localhost:5173",
+                        "https://empathetic-unity-production-1fa8ac52.up.railway.app"
+                )
         );
 
         configuration.setAllowedMethods(
@@ -59,7 +62,7 @@ public class SecurityConfig {
         );
 
         configuration.setAllowedHeaders(
-                List.of("Authorization", "Content-Type")
+                List.of("*")
         );
 
         configuration.setAllowCredentials(false);
